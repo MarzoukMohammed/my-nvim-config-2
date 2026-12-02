@@ -736,6 +736,7 @@ do
     clangd = {},
     pyright = {},
     intelephense = {},
+    lemminx = {},
     -- gopls = {},
     -- tsc = {},
     --
